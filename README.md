@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@TailAdmin](https://github.com/TailAdmin) in [TailAdmin/free-nextjs-admin-dashboard](https://github.com/TailAdmin/free-nextjs-admin-dashboard).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # TailAdmin Next.js - Free Next.js Tailwind Admin Dashboard Template
 
 TailAdmin is a free and open-source admin dashboard template built on **Next.js and Tailwind CSS** providing developers with everything they need to create a feature-rich and data-driven: back-end, dashboard, or admin panel solution for any sort of web project.
